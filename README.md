@@ -21,7 +21,7 @@ back to you, and using it is your call.
 Paste this into Claude:
 
 ```
-https://github.com/Jakeschincariol/arena-skill
+https://github.com/Gspoon19/arena-skill
 
 Install this skill, then confirm /arena works.
 ```
@@ -29,14 +29,14 @@ Install this skill, then confirm /arena works.
 Or copy the folder yourself, in Claude Code:
 
 ```bash
-git clone https://github.com/Jakeschincariol/arena-skill.git
+git clone https://github.com/Gspoon19/arena-skill.git
 cp -r arena-skill/skills/arena ~/.claude/skills/
 ```
 
 Or as a plugin:
 
 ```
-/plugin marketplace add Jakeschincariol/arena-skill
+/plugin marketplace add Gspoon19/arena-skill
 /plugin install arena-skill@arena-skill
 ```
 
@@ -207,7 +207,8 @@ tests/test_bracket.py          the tests
 
 ## Credit
 
-Made by Jake Schincariol, [opusjake.ai](https://opusjake.ai).
+Made by Jake Schincariol, [opusjake.ai](https://opusjake.ai). This copy is a fork of
+[Jakeschincariol/arena-skill](https://github.com/Jakeschincariol/arena-skill).
 
 ## License
 
